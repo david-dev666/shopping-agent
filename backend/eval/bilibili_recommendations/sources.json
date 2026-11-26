@@ -1,0 +1,68 @@
+[
+  {
+    "id": "biba",
+    "author": "笔吧评测室",
+    "title": "【建议收藏】2026年11.11笔记本选购指南：重新定义性价比",
+    "bvid": "BV1tCxk6PE9R",
+    "published": "2026-10-31",
+    "duration_s": 4069,
+    "subtitle": "zh",
+    "category": "laptop",
+    "split": "development"
+  },
+  {
+    "id": "tech",
+    "author": "科技方法派",
+    "title": "内存涨6倍后，5000元双11怎么买笔记本？看完再下单！",
+    "bvid": "BV1UTnV6qEhU",
+    "published": "2026-10-19",
+    "duration_s": 879,
+    "subtitle": "ai-zh",
+    "category": "laptop",
+    "split": "holdout"
+  },
+  {
+    "id": "xiaobai",
+    "author": "小白测评",
+    "title": "「小白」双11手机怎么选？ 2026全价位购机指南！",
+    "bvid": "BV1ZKxC6EE5k",
+    "published": "2026-10-31",
+    "duration_s": 1037,
+    "subtitle": "ai-zh",
+    "category": "phone",
+    "split": "development"
+  },
+  {
+    "id": "dami",
+    "author": "大米评测",
+    "title": "【建议收藏】这些才是真香机！2026 双11 手机推荐 | 大米评测",
+    "bvid": "BV1DFxg6VEgk",
+    "published": "2026-10-27",
+    "duration_s": 632,
+    "subtitle": "ai-zh",
+    "category": "phone",
+    "split": "holdout"
+  },
+  {
+    "id": "robot12",
+    "author": "阿拓测评",
+    "title": "【2026扫地机器人】双十一扫地机器人怎么选？不看参数只讲体验，12款大横评 友望/石头/大疆/科沃斯/追觅/云鲸/米家",
+    "bvid": "BV12Enb6LEXs",
+    "published": "2026-10-23",
+    "duration_s": 878,
+    "subtitle": "ai-zh",
+    "category": "robot_vacuum",
+    "split": "development"
+  },
+  {
+    "id": "robot3",
+    "author": "搞事测评",
+    "title": "2026双十一旗舰扫地机横评，云鲸、石头、科沃斯，从避障到自清洁一次测透",
+    "bvid": "BV13yaJ6oEDP",
+    "published": "2026-09-29",
+    "duration_s": 735,
+    "subtitle": "ai-zh",
+    "category": "robot_vacuum",
+    "split": "holdout"
+  }
+]
