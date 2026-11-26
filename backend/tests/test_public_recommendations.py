@@ -2,7 +2,7 @@ from pathlib import Path
 
 from eval.recommendations import Prediction, evaluation_input, load_dataset, score_case, summarize
 
-DATASET = Path(__file__).resolve().parents[1] / "eval" / "bilibili_recommendations"
+DATASET = Path(__file__).resolve().parents[1] / "eval" / "public_recommendations"
 
 
 def test_ranking_report_distinguishes_retrieval_rank_and_evidence_errors():

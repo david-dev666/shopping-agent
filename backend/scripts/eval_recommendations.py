@@ -1,4 +1,4 @@
-"""Validate, export, and score the Bilibili recommendation benchmark."""
+"""Validate, export, and score the public recommendation benchmark."""
 
 import argparse
 import json
@@ -15,7 +15,7 @@ from eval.recommendations import (
     summarize,
 )
 
-DATASET = Path(__file__).resolve().parents[1] / "eval" / "bilibili_recommendations"
+DATASET = Path(__file__).resolve().parents[1] / "eval" / "public_recommendations"
 
 
 def main():
@@ -28,7 +28,7 @@ def main():
     args = parser.parse_args()
 
     try:
-        manifest, sources, products, all_cases = load_dataset(args.dataset)
+        manifest, _, products, all_cases = load_dataset(args.dataset)
         cases = {
             key: case for key, case in all_cases.items()
             if args.split in {"all", case.split}
@@ -51,7 +51,6 @@ def main():
             "cases": len(cases),
             "products": len(selected_product_ids),
             "sources": len(selected_sources),
-            "source_authors": sorted({sources[key].author for key in selected_sources}),
             "cases_by_category": dict(Counter(case.category for case in cases.values())),
             "cases_by_split": dict(Counter(case.split for case in cases.values())),
         }

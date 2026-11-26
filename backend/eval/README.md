@@ -2,7 +2,7 @@
 
 当前主评测见 [Agent 工作流评测](../../docs/13-agent-evaluation.md)，本文件保留历史标题样本的说明。
 
-笔记本、手机和扫地机器人的外部推荐标签与离线判分见 [B 站商品推荐评测集](bilibili_recommendations/README.md)。
+笔记本、手机和扫地机器人的参考标签与离线判分见 [商品推荐评测集](public_recommendations/README.md)。
 
 由 Codex 阅读真实采集的标题与报价并写下标签和依据，不要求用户组织人工标注、抽查或凑满 200 组。不增加自动评审服务、模型供应商配置或标注平台。
 

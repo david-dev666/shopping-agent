@@ -1,0 +1,32 @@
+[
+  {
+    "id": "group-01",
+    "category": "laptop",
+    "split": "development"
+  },
+  {
+    "id": "group-02",
+    "category": "laptop",
+    "split": "holdout"
+  },
+  {
+    "id": "group-03",
+    "category": "phone",
+    "split": "development"
+  },
+  {
+    "id": "group-04",
+    "category": "phone",
+    "split": "holdout"
+  },
+  {
+    "id": "group-05",
+    "category": "robot_vacuum",
+    "split": "development"
+  },
+  {
+    "id": "group-06",
+    "category": "robot_vacuum",
+    "split": "holdout"
+  }
+]

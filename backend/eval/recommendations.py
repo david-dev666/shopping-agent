@@ -1,8 +1,7 @@
-"""Compare recommendations with time-stamped editorial evidence on fixed candidates."""
+"""Compare recommendations with reference labels on fixed candidates."""
 
 import json
 from collections import Counter
-from datetime import date
 from pathlib import Path
 from typing import Literal
 
@@ -20,22 +19,18 @@ class Record(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
 
-class Source(Record):
+class SourceGroup(Record):
+    model_config = ConfigDict(extra="ignore")
+
     id: str
-    author: str
-    title: str
-    bvid: str = Field(pattern=r"^BV[0-9A-Za-z]+$")
-    published: date
-    duration_s: PositiveInt
-    subtitle: Literal["zh", "ai-zh"]
     category: Category
     split: Split
 
 
 class Evidence(Record):
+    model_config = ConfigDict(extra="ignore")
+
     source: str
-    start_s: int = Field(ge=0)
-    end_s: PositiveInt
     note: str = Field(min_length=1)
 
 
@@ -113,9 +108,6 @@ def check_source(evidence: Evidence, sources, category: Category, split: Split |
     source = sources.get(evidence.source)
     if source is None or source.category != category or split and source.split != split:
         raise ValueError(f"source outside category or split: {evidence.source}")
-    if not evidence.start_s < evidence.end_s <= source.duration_s:
-        raise ValueError(f"timestamp outside video: {evidence.source}")
-    return source
 
 
 def load_dataset(root: Path):
@@ -127,11 +119,9 @@ def load_dataset(root: Path):
             raise ValueError(f"dataset fingerprint differs: {name}")
 
     sources = index_by_id(
-        Source.model_validate(s)
+        SourceGroup.model_validate(s)
         for s in json.loads((root / "sources.json").read_text(encoding="utf-8"))
     )
-    if len({source.bvid for source in sources.values()}) != len(sources):
-        raise ValueError("one video must not be duplicated across sources")
     products = index_by_id(Product.model_validate(p) for p in json_lines(root / "products.jsonl"))
     cases = index_by_id(Case.model_validate(c) for c in json_lines(root / "cases.jsonl"))
     if not cases:

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "dataset_id": "public-recommendations-2026-double-11-v1",
+  "source_window": "2026 双十一导购与实测",
+  "labels": "根据公开评测资料和选购条件整理的参考标签",
+  "prices": "历史参考价，部分为近似值或附带优惠条件",
+  "sha256": {
+    "sources.json": "3879d3531bedd39665b91e3d43e2db0471da4d1d7703cd3dddb1222529318a59",
+    "products.jsonl": "d698ef6fee58537b0d5dfdcc4d44619cdd5e09a18bb88c7ce3a07d466ccecc03",
+    "cases.jsonl": "cdee41b20972b278f1f750700e8c11e86b5219109c4ca9f0a34de802d8cf78e4"
+  }
+}
